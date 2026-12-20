@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi all, I'm LeahWashington1999 📷
 
-<!--
-**LeahWashington1999/LeahWashington1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who loves meditation and self-hosting
 
-Here are some ideas to get you started:
+> Howdy, I'm a systems programmer. Always shipping something. Working mostly in C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning JavaScript and Rust; Building a home lab setup.
+
+**What do you work with?**
+JavaScript, OCaml, Python, TypeScript & Node.js, R, Ruby.
+
+**What do you do outside of code?**
+Big on game dev. A firm believer in good documentation.
+
+**What do you do?**
+I'm a researcher. Weekend hacker. Based in New Haven.
+
+_Happy coding!_
